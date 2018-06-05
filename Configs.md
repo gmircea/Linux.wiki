@@ -24,3 +24,11 @@ notebook tab button {
   margin-bottom: 1px;
 }
 ```
+
+## Thunar
+
+To execute sh scripts from thunar:
+```
+xfconf-query --channel thunar --property /misc-exec-shell-scripts-by-default --create --type bool --set TRUE
+```
+View it with `xfce4-settings-editor`
