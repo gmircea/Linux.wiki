@@ -19,6 +19,7 @@ aptitude install xfce4-terminal
 
 ## Auth manager
 
+Authentication dialogs used for obtaining privileges.
 In order for programs that need to be run as root to ask for password:
 Also needed to mount external/Windows partitions, otherwise it fails to mount.
 After installing it will ask for password.
