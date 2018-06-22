@@ -21,3 +21,24 @@ aptitude install xfce4-terminal
 
 If problem after installing virtualbox: 
 https://bugs.launchpad.net/ubuntu/+source/virtualbox/+bug/1571210
+
+## USB Hdd 
+
+smartctl may fail with:
+
+```
+Read Device Identity failed: scsi error unsupported field in scsi command
+```
+
+Also hdparm may fail with:
+
+```
+SG_IO: bad/missing sense data
+```
+
+ it can be circumvented by
+
+```
+$ echo options usb-storage quirks=0bc2:ab26:u | sudo tee /etc/modprobe.d/blacklist_uas_0bc2.conf
+$ sudo update-initramfs -u
+```
