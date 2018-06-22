@@ -17,6 +17,16 @@ aptitude install xfce4
 aptitude install xfce4-terminal
 ```
 
+## Auth manager
+
+In order for programs that need to be run as root to ask for password:
+Also needed to mount external/Windows partitions, otherwise it fails to mount.
+After installing it will ask for password.
+
+```
+aptitude install policykit-1-gnome
+```
+
 ## Virtualbox
 
 If problem after installing virtualbox: 
