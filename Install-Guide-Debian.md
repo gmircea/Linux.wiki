@@ -42,3 +42,5 @@ SG_IO: bad/missing sense data
 $ echo options usb-storage quirks=0bc2:ab26:u | sudo tee /etc/modprobe.d/blacklist_uas_0bc2.conf
 $ sudo update-initramfs -u
 ```
+see https://www.smartmontools.org/ticket/971
+https://unix.stackexchange.com/questions/239782/connection-problem-with-usb3-external-storage-on-linux-uas-driver-problem
