@@ -3,6 +3,15 @@
 * safe delete
 * Lynx-like motion
 
+`mc` has the ability to exit to its current directory. Meaning, you can navigate the filesystem using `mc` (sometimes it’s easier than cding into that one directory buried deep down somewhere) and when you quit mc (F10), your shell will automagically cd to that directory. This is done thanks to the `mc-wrapper` script that should be bundled with your installation of `mc`. The exact location is dependent on your distribution - in mine (Gentoo) it’s /usr/libexec/mc/, in Ubuntu supposedly it’s in /usr/share/mc/bin/. Once found, modify your `~/.bashrc`:
+
+```
+alias mc='. /usr/libexec/mc/mc-wrapper.sh'
+```
+
+Restart your shell, launch mc, change to another directory, exit and your shell should be set to that new directory.
+
+
 ## Terminator
 
 Terminator supports tabs. Tab header height is sometimes considered too big. This can be fixed with gtk styling. From version 1.9 Terminator uses gtk+ 3, so that configuration can be done in ~/.config/gtk-3.0/gtk.css. The items to customize are 'notebook tab', 'notebook tab button'. (note that this affects other gtk3 applications, too).
