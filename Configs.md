@@ -11,6 +11,7 @@ alias mc='. /usr/libexec/mc/mc-wrapper.sh'
 
 Restart your shell, launch mc, change to another directory, exit and your shell should be set to that new directory.
 
+[Use Midnight Commander like a pro](http://klimer.eu/2015/05/01/use-midnight-commander-like-a-pro/)
 
 ## Terminator
 
