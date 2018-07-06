@@ -42,3 +42,9 @@ To execute sh scripts from thunar:
 xfconf-query --channel thunar --property /misc-exec-shell-scripts-by-default --create --type bool --set true
 ```
 View it with `xfce4-settings-editor`
+
+## Xfce mouse pointers
+
+Download and extract the [Breeze](https://www.xfce-look.org/p/999927) icons in ~/.icons 
+
+They will show up in `Settings -> Mouse and Touchpad -> Theme`
