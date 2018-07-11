@@ -2,8 +2,8 @@
 Some cleanup and install the basics:
 
 ```
-aptitude update; aptitude full-upgrade;
 apt-get install aptitude
+aptitude update; aptitude full-upgrade;
 
 aptitude purge nfs-common libnfsidmap2
 aptitude purge mutt exim4 exim4-base
