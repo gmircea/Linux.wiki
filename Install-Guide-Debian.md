@@ -2,19 +2,27 @@
 Some cleanup and install the basics:
 
 ```
-apt-get install aptitude
 aptitude update; aptitude full-upgrade;
+apt-get install aptitude
+
 aptitude purge nfs-common libnfsidmap2
 aptitude purge mutt exim4 exim4-base
-aptitude install mc htop 
-aptitude install apt-transport-https irqbalance
+
+aptitude install mc htop screen apt-transport-https irqbalance apt-file sshfs
+
+aptitude install firmware-linux firmware-realtek
+aptitude install hdparm lm-sensors gsmartcontrol
 ```
 
 xfce
 
 ```
-aptitude install xfce4
-aptitude install xfce4-terminal
+aptitude install xfce4 xfce4-terminal xfce4-goodies
+aptitude install lightdm-gtk-greeter-settings ttf-mscorefonts-installer terminator 
+```
+
+```
+aptitude install chromium thunderbird pidgin
 ```
 
 ## Auth manager
