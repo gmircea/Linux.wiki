@@ -18,11 +18,15 @@ xfce
 
 ```
 aptitude install xfce4 xfce4-terminal xfce4-goodies
-aptitude install lightdm-gtk-greeter-settings ttf-mscorefonts-installer terminator 
+aptitude install lightdm-gtk-greeter-settings ttf-mscorefonts-installer terminator qpdfview
 ```
 
 ```
-aptitude install chromium thunderbird pidgin
+aptitude install chromium thunderbird pidgin firefox
+```
+
+```
+aptitude install sqlitebrowser xdotool
 ```
 
 ## Auth manager
