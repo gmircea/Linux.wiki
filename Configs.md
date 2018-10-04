@@ -48,3 +48,17 @@ View it with `xfce4-settings-editor`
 Download and extract the [Breeze](https://www.xfce-look.org/p/999927) icons in ~/.icons 
 
 They will show up in `Settings -> Mouse and Touchpad -> Theme`
+
+## Thunderbird & Firetray
+
+Starting from TB 60, Firetray doesn't work anymore, it's discontinued...
+There is a [fork](https://github.com/foudfou/FireTray/issues/238#issuecomment-422556329) which works.
+```
+git clone https://github.com/firetray-updates/FireTray
+cd FireTray/src
+make build
+ls ../build-*/*.xpi    # <-- your xpi, ready to be installed
+(you can use a packed extension on Linux, so the xpi is fine)
+
+As I also mentioned in my previous comment, you can just download the source code (even via github), take the src/ directory, rename it to {9533f794-00b4-4354-aa15-c2bbda6989f8} and place it in ~/.thunderbird/PROFILE/extensions. The default profile is something like XXXX.default, read ~/.thunderbird/profiles.ini for the exact name.
+``` 
