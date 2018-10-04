@@ -53,6 +53,8 @@ They will show up in `Settings -> Mouse and Touchpad -> Theme`
 
 Starting from TB 60, Firetray doesn't work anymore, it's discontinued...
 There is a [fork](https://github.com/foudfou/FireTray/issues/238#issuecomment-422556329) which works.
+Also see that link for discussion.
+It seems there is an alternative but needs extras to build(you have to built it yourself): https://github.com/gyunaev/birdtray
 ```
 git clone https://github.com/firetray-updates/FireTray
 cd FireTray/src
