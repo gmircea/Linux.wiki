@@ -62,3 +62,4 @@ ls ../build-*/*.xpi    # <-- your xpi, ready to be installed
 
 As I also mentioned in my previous comment, you can just download the source code (even via github), take the src/ directory, rename it to {9533f794-00b4-4354-aa15-c2bbda6989f8} and place it in ~/.thunderbird/PROFILE/extensions. The default profile is something like XXXX.default, read ~/.thunderbird/profiles.ini for the exact name.
 ``` 
+Download my builded [xpi](https://github.com/gmircea/Linux/blob/master/Thunderbird_Firetray/firetray-0.6.1.xpi): 
