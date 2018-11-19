@@ -31,3 +31,7 @@ Use the command to find store location:
 find ~/ -name "cert9.db"
 ```
  
+
+References:
+* https://manuals.gfi.com/en/kerio/connect/content/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
+* https://thomas-leister.de/en/how-to-import-ca-root-certificate/
