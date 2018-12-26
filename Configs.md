@@ -72,6 +72,7 @@ Download my builded [xpi](https://github.com/gmircea/Linux/blob/master/Thunderbi
 config files stored in `/usr/share/java/serviio/config`
 
 In order to work with Android + BubbleUPnP + MxPlayer a profile needs to be assigned to the Android device, other that the default, otherwise you cannot rewind all the movies.
+
 There are disabled profiles available in a separate file called `/usr/share/java/serviio/config/applications-profiles.xml`. This is in the config folder. Open the file in a text editor and find your desired profile. 
 
 There's also a **ServiiGo** profile, which is designed for **Android** devices as well. This needs to be enabled and assigned to the Android device.
