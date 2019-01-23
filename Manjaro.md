@@ -16,6 +16,94 @@ efibootmgr -c -L "Manjaro" -l `\EFI\Manjaro\grubx64.efi`
 ```
 Now grub should use Manjaro as default.
 
+## grub fix after windows reinstall
+
+After windows updated to new version, grub broken cannot boot in linux, windows can boot using F12 - bios menu
+
+```
+Error: unknown filesystem.
+grub rescue>
+```
+How to repair GRUB
+
+1. Type the following command and press Enter:
+
+```
+ls
+ls (hd0)
+ls (hd0,gpt5)
+ls (hd0,gpt5)/ 
+../ lost+found/ etc/ media/ bin/ .....
+set prefix=(hd0,gpt5)/boot/grub
+set root=(hd0,gpt5)
+ls /
+insmod normal
+normal
+```
+
+Do this for every partition until you see something, like:
+
+```
+grub rescue> ls (hd0,gpt5)/./ ../ lost+found/ etc/ media/ bin/ boot/ dev/ home/ lib/ mnt/ opt/ proc/ root/ run/ sbin/ selinux/ srv/ sys/ tmp/ usr/ var/ initrd.img initrd.img.old vmlinuz cdrom/ grub rescue>
+```
+
+In my example is (hd0,gpt5) the correct partition and I'll be using this partition as an example in the following steps, so don't forget to replace gpt5 with your correct partition.
+
+3. Type the following command and press Enter:
+
+```
+set prefix=(hd0,gpt5)/boot/grub
+```
+
+Don't forget to replace gpt5 with your partition.
+
+4. Type the following command and press Enter:
+
+```
+set root=(hd0,gpt5)
+```
+
+Don't forget to replace gpt5 with your partition.
+
+5. Type the following command and press Enter:
+
+```
+ls /
+```
+
+6. Type the following command and press Enter:
+
+```insmod normal```
+
+7. Type the following command and press Enter:
+
+```
+normal
+```
+
+The Grub will now open a boot menu and display all installed operating systems.
+
+8. Boot into Linux Mint or Ubuntu.
+
+9. Open a Terminal window.
+
+10. Type the following command and press Enter:
+
+```
+sudo update-grub
+```
+
+11. Type the following command and press Enter:
+
+```
+sudo grub-install /dev/sda
+```
+
+12. Close the Terminal.
+
+This solution fixed my problem and hopefully, it will also fix your problem.
+
+
 ## Clean Tips
 
 Clear your pacman cache, Remove software you don’t use, Kill the orphans!
