@@ -109,3 +109,14 @@ This solution fixed my problem and hopefully, it will also fix your problem.
 Clear your pacman cache, Remove software you don’t use, Kill the orphans!
 http://colinrrobinson.com/technology/linux/free-space-rootfs-arch-linux/
 
+## Flicker at startup - different resolutions during boot
+
+```
+/etc/mkinitcpio.conf
+MODULES=(... i915 ...)`
+
+regenerate initram
+# mkinitcpio -P
+```
+
+[Early KMS start](https://wiki.archlinux.org/index.php/kernel_mode_setting#Early_KMS_start)
