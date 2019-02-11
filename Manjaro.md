@@ -133,3 +133,12 @@ then regenerate grub config:
 ```
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
+
+## Verbose mode at boot
+
+In the `etc/default/grub` file, remove `quiet` from `GRUB_CMDLINE_LINUX_DEFAULT`
+then:
+
+```
+grub-mkconfig -o /boot/grub/grub.cfg
+```
