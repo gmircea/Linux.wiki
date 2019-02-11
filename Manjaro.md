@@ -120,3 +120,16 @@ regenerate initram
 ```
 
 [Early KMS start](https://wiki.archlinux.org/index.php/kernel_mode_setting#Early_KMS_start)
+
+## grub error regarding disk filter writes
+
+```
+error:  Diskfilter writes are not supported
+```
+
+To fix it we need to comment the line `GRUB_SAVEDEFAULT=true` in the `etc/default/grub`
+then regenerate grub config:
+
+```
+grub-mkconfig -o /boot/grub/grub.cfg
+```
