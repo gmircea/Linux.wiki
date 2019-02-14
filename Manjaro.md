@@ -149,3 +149,12 @@ In the `etc/default/grub` file, update `GRUB_CMDLINE_LINUX` adding `allow-discar
 ```
 GRUB_CMDLINE_LINUX="cryptdevice=UUID=41f68d8b-0d4c-43f2-bc75-ae90035dde71:cryptroot:allow-discards"
 ```
+
+Enable Periodic TRIM: [Periodic TRIM](https://wiki.archlinux.org/index.php/Solid_state_drive#Periodic_TRIM)
+
+Start now and enable periodic operation:
+
+```
+systemctl start fstrim.service
+systemctl enable fstrim.timer
+```
