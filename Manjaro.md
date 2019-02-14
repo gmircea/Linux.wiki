@@ -142,3 +142,10 @@ then:
 ```
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
+## Discard/TRIM support for solid state drives (SSD)
+
+In the `etc/default/grub` file, update `GRUB_CMDLINE_LINUX` adding `allow-discards`:
+
+```
+GRUB_CMDLINE_LINUX="cryptdevice=UUID=41f68d8b-0d4c-43f2-bc75-ae90035dde71:cryptroot:allow-discards"
+```
