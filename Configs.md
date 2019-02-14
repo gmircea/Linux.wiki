@@ -15,7 +15,7 @@ Restart your shell, launch mc, change to another directory, exit and your shell 
 
 ## Terminator
 
-Terminator supports tabs. Tab header height is sometimes considered too big. This can be fixed with gtk styling. From version 1.9 Terminator uses gtk+ 3, so that configuration can be done in ~/.config/gtk-3.0/gtk.css. The items to customize are 'notebook tab', 'notebook tab button'. (note that this affects other gtk3 applications, too).
+Terminator supports tabs. Tab header height is sometimes considered too big. This can be fixed with gtk styling. From version 1.9 Terminator uses gtk+ 3, so that configuration can be done in `~/.config/gtk-3.0/gtk.css`. The items to customize are 'notebook tab', 'notebook tab button'. (note that this affects other gtk3 applications, too).
 
 Example config:
 ```
@@ -34,6 +34,24 @@ notebook tab button {
   margin-bottom: 1px;
 }
 ```
+
+### Active tab background color
+
+Add to `~/.config/gtk-3.0/gtk.css`:
+
+```
+.terminator-terminal-window notebook tab:checked {
+    background-color: #bcbcbc;
+    background-image: none;
+}
+
+.terminator-terminal-window notebook tab:checked label {
+    color: #303030;
+
+}
+```
+
+[Source](http://blog.nabam.net/workstation/2017/09/15/terminator_tabs/)
 
 ## Thunar
 
