@@ -109,6 +109,8 @@ This solution fixed my problem and hopefully, it will also fix your problem.
 Clear your pacman cache, Remove software you don’t use, Kill the orphans!
 http://colinrrobinson.com/technology/linux/free-space-rootfs-arch-linux/
 
+https://wiki.archlinux.org/index.php/pacman#Cleaning_the_package_cache
+
 ## Flicker at startup - different resolutions during boot
 
 ```
