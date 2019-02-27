@@ -94,3 +94,22 @@ In order to work with Android + BubbleUPnP + MxPlayer a profile needs to be assi
 There are disabled profiles available in a separate file called `/usr/share/java/serviio/config/applications-profiles.xml`. This is in the config folder. Open the file in a text editor and find your desired profile. 
 
 There's also a **ServiiGo** profile, which is designed for **Android** devices as well. This needs to be enabled and assigned to the Android device.
+
+## sxiv
+
+Browse through images in directory after opening a single file
+Place this script in `/usr/local/bin` and call it like this:
+
+```
+$ sxiv_wrapper.sh a_single_image.jpg
+```
+
+For MC: Edit extension file
+Search for the following block and replace action for Open:
+
+```
+include/image
+<------>#Open=/usr/lib/mc/ext.d/image.sh open ALL_FORMATS
+<------>Open=/usr/local/bin/sxiv_wrapper.sh %f
+<------>View=%view{ascii} /usr/lib/mc/ext.d/image.sh view ALL_FORMATS
+```
