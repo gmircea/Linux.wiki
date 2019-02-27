@@ -98,13 +98,15 @@ There's also a **ServiiGo** profile, which is designed for **Android** devices a
 ## sxiv
 
 Browse through images in directory after opening a single file
-Place this script in `/usr/local/bin` and call it like this:
+
+Place [this script](https://github.com/ranger/ranger/blob/master/examples/rifle_sxiv.sh) in `/usr/local/bin` and call it like this:
 
 ```
 $ sxiv_wrapper.sh a_single_image.jpg
 ```
 
 For MC: Edit extension file
+
 Search for the following block and replace action for Open:
 
 ```
