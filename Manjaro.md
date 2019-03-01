@@ -103,6 +103,30 @@ sudo grub-install /dev/sda
 
 This solution fixed my problem and hopefully, it will also fix your problem.
 
+## Fonts
+
+Celcius was not working so I had to install noto-fonts.
+
+Others are also recommended:
+
+```
+sudo pacman -S noto-fonts
+sudo pacman -S ttf-roboto
+```
+Balint:
+
+```
+$ equery l media-fonts/*
+ * Searching for * in media-fonts ...
+[IP-] [  ] media-fonts/droid-113-r5:0
+[IP-] [  ] media-fonts/encodings-1.0.4-r3:0
+[IP-] [  ] media-fonts/font-util-1.3.1:0
+[IP-] [  ] media-fonts/liberation-fonts-2.00.1-r3:0
+[IP-] [  ] media-fonts/noto-20181024:0
+[IP-] [  ] media-fonts/roboto-2.138:0
+[IP-] [  ] media-fonts/terminus-font-4.46:0
+[IP-] [  ] media-fonts/urw-fonts-2.4.9:0
+```
 
 ## Clean Tips
 
