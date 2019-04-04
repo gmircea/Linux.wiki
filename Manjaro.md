@@ -170,11 +170,13 @@ grub-mkconfig -o /boot/grub/grub.cfg
 ```
 ## Discard/TRIM support for solid state drives (SSD)
 
-In the `etc/default/grub` file, update `GRUB_CMDLINE_LINUX` adding `allow-discards`:
+If using a `cryptsetup` container you need to do this first: in the `/etc/default/grub` file, update `GRUB_CMDLINE_LINUX` adding `allow-discards`:
 
 ```
 GRUB_CMDLINE_LINUX="cryptdevice=UUID=41f68d8b-0d4c-43f2-bc75-ae90035dde71:cryptroot:allow-discards"
 ```
+
+Then continue with the following step:
 
 Enable Periodic TRIM: [Periodic TRIM](https://wiki.archlinux.org/index.php/Solid_state_drive#Periodic_TRIM)
 
