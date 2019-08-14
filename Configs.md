@@ -115,3 +115,7 @@ include/image
 <------>Open=/usr/local/bin/sxiv_wrapper.sh %f
 <------>View=%view{ascii} /usr/lib/mc/ext.d/image.sh view ALL_FORMATS
 ```
+## XFCE screen blank after lock
+
+For screensaver and locking support install `xfce4-screensaver` and uninstall `light-locker xscreensaver`
+
