@@ -119,3 +119,4 @@ include/image
 
 For screensaver and locking support install `xfce4-screensaver` and uninstall `light-locker xscreensaver`
 
+Then logout and login again.
