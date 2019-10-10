@@ -24,3 +24,6 @@ and instead set them manually:
 ```
 # setcap cap_net_bind_service=+ep /usr/bin/pihole-FTL
 ```
+
+Configure pi-hole as DNS server in LEDE:
+Network->Interfaces>LAN>Edit>Advanced Settings>DHCP Server>Advanced Settings>DHCP Options>`6,192.168.1.16`
