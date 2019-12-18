@@ -121,6 +121,10 @@ This [script](../blob/master/Manjaro/dotconfigs/.config/sxiv/exec/image-info) mu
 
 `exiftool` must be installed.
 
+If data must be read from multiple fields, e.g. in case one is missing use the next available one, use this:
+
+https://exiftool.org/forum/index.php?topic=9647.msg50095#msg50095
+
 ## XFCE screen blank after lock
 
 For screensaver and locking support install `xfce4-screensaver` and uninstall `light-locker xscreensaver`
