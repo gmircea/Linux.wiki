@@ -117,7 +117,7 @@ include/image
 ```
 
 ### Display EXIF data in status bar
-This [script](../../blob/master/Manjaro/dotconfigs/.config/sxiv/exec/image-info) must be copied in the `.config` directory.
+This [script](../blob/master/Manjaro/dotconfigs/.config/sxiv/exec/image-info) must be copied in the `.config` directory.
 
 `exiftool` must be installed.
 
