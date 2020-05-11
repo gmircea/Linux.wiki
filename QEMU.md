@@ -18,7 +18,7 @@ exec qemu-system-x86_64 -enable-kvm \
      -smp 2 \
      -m 1536M \
      -drive file=debian9-amd64.img,format=raw,if=virtio \
-     -netdev user,id=net0,hostfwd=tcp::22961-:22 \
+     -netdev user,id=net0,hostfwd=tcp::22900-:22 \
      -device virtio-net-pci,netdev=net0 \
      -usb \
      -device usb-tablet \
@@ -27,6 +27,8 @@ exec qemu-system-x86_64 -enable-kvm \
 ```
 
 Use `qemu-system-i386` if a 32 bit machine is needed.
+
+The above will start a VM with NAT, internet access, SSH server forwarded to localhost port `22900`
 
 Start VM: `./qemu-ubuntu.sh`
 
