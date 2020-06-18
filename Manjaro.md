@@ -186,3 +186,14 @@ Start now and enable periodic operation:
 systemctl start fstrim.service
 systemctl enable fstrim.timer
 ```
+
+## Multiple monitors
+
+While using multiple monitors, if the external one is on the left side (and the right one is set as the main display), the panel and the icons are displayed on the left one.
+
+* display icons on the main display:
+Right click on Desktop -> Desktop Settings ... -> Icons Tab -> Show icons on primary display
+
+* display panel on the main display:
+Right click on the panel -> Panel -> Panel Preferences... -> Output dropdown -> Primary
+
