@@ -111,7 +111,7 @@ Others are also recommended:
 
 ```
 sudo pacman -S noto-fonts
-sudo pacman -S ttf-roboto
+sudo pacman -S ttf-roboto ttf-dejavu
 ```
 Balint:
 
