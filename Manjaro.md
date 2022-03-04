@@ -133,7 +133,26 @@ $ equery l media-fonts/*
 Clear your pacman cache, Remove software you don’t use, Kill the orphans!
 http://colinrrobinson.com/technology/linux/free-space-rootfs-arch-linux/
 
+For recursively removing orphans and their configuration files:
+    
+    # pacman -Qtdq | pacman -Rns -
+
+The paccache(8) script, provided within the pacman-contrib package, deletes all cached versions of installed and uninstalled packages, except for the most recent three, by default. To retain only one past version use: 
+
+    # paccache  -k 1 -r
+
 https://wiki.archlinux.org/index.php/pacman#Cleaning_the_package_cache
+
+### Sort packages by size
+
+    # 1st step install expac
+    $ sudo pacman -S expac
+    # 2nd step run 
+    $ expac "%n %m" -l'\n' -Q $(pacman -Qq) | sort -rhk 2 | less
+
+### Gdu – A Pretty Fast Disk Usage Analyzer for Linux
+
+    $ gdu
 
 ## Flicker at startup - different resolutions during boot
 
