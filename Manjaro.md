@@ -1,7 +1,8 @@
-## grub problems
-After install grub was not updated with the manjaro entry.
-Using the live usb we can detect what's installed and then start Manjaro from sda - Detect EFi loaders
-After starting the machine as root we can have a look in /boot/efi
+## GRUB problems
+After install GRUB was not updated with the Manjaro entry.
+Using the live USB we can detect what's installed and then start Manjaro from sda - Detect EFi loaders
+
+After starting the machine as `root` we can have a look in `/boot/efi`
 
 ```
 #print info
@@ -11,14 +12,16 @@ efibootmgr -v
 efibootmgr -b 0 -B
 
 #add new entry
-efibootmgr -c -L "Manjaro" -l `\EFI\Manjaro\grubx64.efi`
+efibootmgr -c -L "Manjaro" -l '\EFI\Manjaro\grubx64.efi' -d <DISK>
 
 ```
-Now grub should use Manjaro as default.
+`DISK` defaults to `/dev/sda`
 
-## grub fix after windows reinstall
+Now GRUB should use Manjaro as default.
 
-After windows updated to new version, grub broken cannot boot in linux, windows can boot using F12 - bios menu
+## GRUB fix after Windows reinstall
+
+After Windows updated to new version, grub broken cannot boot in linux, windows can boot using F12 - bios menu
 
 ```
 Error: unknown filesystem.
