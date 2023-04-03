@@ -113,7 +113,7 @@ Celcius was not working so I had to install noto-fonts.
 Others are also recommended:
 
 ```
-sudo pacman -S noto-fonts
+sudo pacman -S noto-fonts noto-fonts-emoji
 sudo pacman -S ttf-roboto ttf-dejavu
 ```
 Balint:
