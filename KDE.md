@@ -3,6 +3,7 @@
 ## Konsole
 
 Fix colors in MC using Konsole:
+
 Create new profile, and edit it, right click > Edit current Profile > Appearance > Color scheme  & font > Linux Colors
 
 ## Task bar for each monitor
