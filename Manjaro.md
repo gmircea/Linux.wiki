@@ -13,6 +13,8 @@ efibootmgr -b 0 -B
 
 #add new entry
 efibootmgr -c -L "Manjaro" -l '\EFI\Manjaro\grubx64.efi' -d <DISK>
+# Tuxedo Pulse 15 Gen 2:
+efibootmgr -c -L "Manjaro" -l '\EFI\Manjaro\grubx64.efi' -d /dev/nvme0n1
 
 ```
 `DISK` defaults to `/dev/sda`
